@@ -1,0 +1,651 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:2:1-104:12
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:2:1-104:12
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:2:1-104:12
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:2:1-104:12
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\34304b2d824700689bddbfd9b880c2d1\transformed\camera-video-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\016eefdbbc4dea558ec261f26a8e3196\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1eec4d3e502a0d019551fbec95c6b83c\transformed\camera-view-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3b481c17532bfbcc5c05115686f70c99\transformed\appcompat-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5fd58c2a6e154b9974d7052b15d6f660\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [top.yukonga.miuix.kmp:miuix-ui-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\00c4a686cf68c91aaec613cb7db8e8b3\transformed\miuix-ui\AndroidManifest.xml:2:1-7:12
+MERGED from [top.yukonga.miuix.kmp:miuix-core-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\19c111dddc2edf11cfdc8771d27ec827\transformed\miuix-core\AndroidManifest.xml:2:1-7:12
+MERGED from [top.yukonga.miuix.kmp:miuix-squircle-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\f1404a38e6c7fd06fb2b65df5125e085\transformed\miuix-squircle\AndroidManifest.xml:2:1-7:12
+MERGED from [top.yukonga.miuix.kmp:miuix-shader-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\639b3295d78e0dd4a2fb4dd1e1d7b091\transformed\miuix-shader\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.animation:animation-core-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\10645ff79eefc299219c0767f5cf43b7\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.animation:animation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\eb7409b2f740eef5e5773d4717ff6572\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.foundation:foundation-layout-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a096e448eae151ade06effe0616f98e7\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.foundation:foundation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\02463a334dda2e27c1b76acb9c247924\transformed\foundation\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.material3:material3-window-size-class-android:1.12.0-alpha03] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3e279af4042d503d3a4c4479dc902ca7\transformed\material3-window-size-class\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-unit-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\cfc71e519b158900e9c068768843b92a\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-graphics-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\447b53ee5f01b6d2fc5345cddd18287a\transformed\ui-graphics\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-geometry-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\4019a0d92e5001bf8c5dcec9df14fb5d\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-util-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\30007d513acf40133729be14039d69ea\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-text-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\afd89e1c08fe0b735259a05e004329b8\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1cc3269ac9aa693c92ebc7223654bf72\transformed\ui\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\dfc2a155f4e674ae85aebdccb1b88d83\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\294658bd168c7c0eda2e39bb38c6736c\transformed\navigationevent-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a83c821a628c0ecda7cfc5baec180706\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d34b530277ac62ef8f99a4cb0b123996\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\75307a3df2f2228770a9fed2ed01b3bc\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\788df80a9224fe828e3994dde748bc4a\transformed\foundation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-window-size-class-android:1.5.0-alpha22] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1985c9e36bf922e682bd6a011fa293f7\transformed\material3-window-size-class\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b44f12bea9d1a976c8c21e98b6607281\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ef1d67aadd1410df7045d4a2a83e4ed2\transformed\ui-graphics\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bd5155b9832d8c181e2887a9b4539f2b\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\490c3aeca7db87636123dc129be8c4e1\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\9f923ad1dfdcc008f77799c9a2e0c479\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b02a4620ca2688089718850fa809920d\transformed\ui\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\2f63f13afc069b5dc4b7935cc27d3d92\transformed\activity-ktx-1.12.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\82bd36287d5f3c90c0bcb181fabe1c59\transformed\activity-1.12.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7b4169be4843636e7ef817a16f07d7ee\transformed\activity-compose-1.12.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\eddd95482c239159971b815c91022273\transformed\room-ktx-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7c77ab3c8c32f60b9c6dc4bb7e20f789\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3500d986c9069e0ed4a9f8b268fd1f24\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\2e454a6568fa6bd44406786f62d12a17\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\46536965a4911df0c99398c045618333\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\af85bd6a1846d93892819b711704c5d4\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3fe61da0fc5a1531bd1436e6e3499458\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\478f3af55988bf043f1c0c5a35417da5\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6a9fb3bde1ef24ee90d82c3c61e5cddc\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\aff926336d7eb231495476b704703f04\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bf1137a4b51e741285338bcee6c44c74\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5a0c70a2eeb7bbc3dbd4e809f6a8c71a\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\22ff340438206f652fada0c30f5f72ae\transformed\runtime-retain\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\be3e642ae35f6acf32d6318a05cb650b\transformed\savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\8752b452548fdf09405e43a0ee85a86f\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\0a66fca2e7c8cd2ed7f54deee1c24715\transformed\savedstate-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3056a4e364d65a43e3af86907a39aebf\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.runtime:runtime-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\79b4de35dd2e27b9d19482eb1c13bbef\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.runtime:runtime-saveable-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a745f6e67dfc43e9aef7d6daff68f54f\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\aa1ca1e077269181fcc3d945e1772ae8\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7d6c41f37933439d8e9771c6a52dfcac\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\01289edf040d9823ff87db449dd1fd39\transformed\core-ktx-1.16.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d09d78d397adc99fdfb104d22e0d79e0\transformed\appcompat-resources-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed32c5073ec76ff28bbe0e2f9ef8df90\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\c3c543dc1b7d62d29054bd710e868376\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\962b5dd1d0af943a201b76da01f614f5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\49a2a87b851cb01e3e453ad18bf954a0\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3b52742f97f3a8b24ec06357a765f795\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bf565b67acd67e49f52ed6c9e8af579f\transformed\window-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\fc5b7af1a6adcca6a24848d262a9a0fe\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\9d1668e6f4e0261ed7ef83b801fb6a5f\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a0ab6e51421c44f6e6db77686ccea52e\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ef404c2e6e8ac349b7873ee1a3c867b8\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.materialkolor:material-color-utilities-android:5.0.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\03259dcfad19815c1792034a5c43f397\transformed\material-color-utilities\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7f1c31056f537a63ff70374d29aa2ff0\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5cfbbc5e80d8eafade2ca7ce73c9072d\transformed\exifinterface-1.3.2\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\fcd259cd0551741a61ff02f08d05f7e6\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\955eb6ca9c53bcc8a6f8553d865a856a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\33ee18aff95f6d69146e59ff2fee9027\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ac4c59fc9fd4aff875269d163cc859ba\transformed\sqlite-framework\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ac7c3678989ff98da4f9468f9ed3ec5f\transformed\sqlite\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\c7251d5081b1e4efb3a0fbcd24aad1a0\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\37c4240697ef23d84c9a9e6ea57d4fd8\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:7:5-74
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:7:22-71
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:9:5-77
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:9:22-74
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:10:5-81
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:10:22-78
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:12:5-81
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:12:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:14:5-68
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:14:22-65
+uses-permission#android.permission.DISABLE_KEYGUARD
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:15:5-75
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:15:22-72
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:17:5-77
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:17:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:18:5-92
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:18:22-89
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:20:5-80
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:20:22-77
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:22:5-95
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:22:22-92
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:23:5-66
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:23:22-63
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:25:5-65
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:25:22-62
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:27:5-78
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:27:22-75
+uses-feature#android.hardware.sensor.accelerometer
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:29:5-99
+	android:required
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:29:72-96
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:29:19-71
+uses-feature#android.hardware.camera
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:30:5-85
+	android:required
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:30:58-82
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:30:19-57
+uses-feature#android.hardware.camera.autofocus
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:31:5-95
+	android:required
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:31:68-92
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:31:19-67
+queries
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:34:5-42:15
+package#com.miui.securitycenter
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:35:9-59
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:35:18-56
+package#com.huawei.systemmanager
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:36:9-60
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:36:18-57
+package#com.coloros.safecenter
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:37:9-58
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:37:18-55
+package#com.oppo.safe
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:38:9-49
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:38:18-46
+package#com.vivo.permissionmanager
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:39:9-62
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:39:18-59
+package#com.samsung.android.lool
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:40:9-60
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:40:18-57
+package#com.oneplus.security
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:41:9-56
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:41:18-53
+application
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:44:5-103:19
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:44:5-103:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\33ee18aff95f6d69146e59ff2fee9027\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\33ee18aff95f6d69146e59ff2fee9027\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:51:9-35
+	android:label
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:49:9-41
+	android:roundIcon
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:48:9-54
+	android:icon
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:47:9-43
+	android:allowBackup
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:46:9-35
+	android:theme
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:50:9-49
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:45:9-34
+activity#com.hanage.alarm.ui.MainActivity
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:53:9-61:20
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:55:13-36
+	android:theme
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:56:13-53
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:54:13-44
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:57:13-60:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:58:17-69
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:58:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:59:17-77
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:59:27-74
+activity#com.hanage.alarm.ui.OnboardingActivity
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:63:9-66:56
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:65:13-37
+	android:theme
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:66:13-53
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:64:13-50
+activity#com.hanage.alarm.ui.EditAlarmActivity
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:68:9-71:56
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:70:13-37
+	android:theme
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:71:13-53
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:69:13-49
+activity#com.hanage.alarm.ui.AlarmRingActivity
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:74:9-81:66
+	android:turnScreenOn
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:79:13-40
+	android:excludeFromRecents
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:78:13-46
+	android:showWhenLocked
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:80:13-42
+	android:launchMode
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:77:13-48
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:76:13-37
+	android:theme
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:81:13-63
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:75:13-49
+receiver#com.hanage.alarm.receiver.AlarmReceiver
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:83:9-85:40
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:85:13-37
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:84:13-51
+receiver#com.hanage.alarm.receiver.BootReceiver
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:87:9-96:20
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:89:13-36
+	tools:ignore
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:90:13-44
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:88:13-50
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:91:13-95:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:92:17-79
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:92:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:93:17-82
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:93:25-79
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:94:17-84
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:94:25-81
+service#com.hanage.alarm.service.AlarmForegroundService
+ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:98:9-101:61
+	android:exported
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:100:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:101:13-58
+	android:name
+		ADDED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml:99:13-59
+uses-sdk
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\34304b2d824700689bddbfd9b880c2d1\transformed\camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\34304b2d824700689bddbfd9b880c2d1\transformed\camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\016eefdbbc4dea558ec261f26a8e3196\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\016eefdbbc4dea558ec261f26a8e3196\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1eec4d3e502a0d019551fbec95c6b83c\transformed\camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1eec4d3e502a0d019551fbec95c6b83c\transformed\camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3b481c17532bfbcc5c05115686f70c99\transformed\appcompat-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3b481c17532bfbcc5c05115686f70c99\transformed\appcompat-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5fd58c2a6e154b9974d7052b15d6f660\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5fd58c2a6e154b9974d7052b15d6f660\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [top.yukonga.miuix.kmp:miuix-ui-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\00c4a686cf68c91aaec613cb7db8e8b3\transformed\miuix-ui\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-ui-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\00c4a686cf68c91aaec613cb7db8e8b3\transformed\miuix-ui\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-core-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\19c111dddc2edf11cfdc8771d27ec827\transformed\miuix-core\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-core-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\19c111dddc2edf11cfdc8771d27ec827\transformed\miuix-core\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-squircle-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\f1404a38e6c7fd06fb2b65df5125e085\transformed\miuix-squircle\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-squircle-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\f1404a38e6c7fd06fb2b65df5125e085\transformed\miuix-squircle\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-shader-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\639b3295d78e0dd4a2fb4dd1e1d7b091\transformed\miuix-shader\AndroidManifest.xml:5:5-44
+MERGED from [top.yukonga.miuix.kmp:miuix-shader-android:0.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\639b3295d78e0dd4a2fb4dd1e1d7b091\transformed\miuix-shader\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.animation:animation-core-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\10645ff79eefc299219c0767f5cf43b7\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.animation:animation-core-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\10645ff79eefc299219c0767f5cf43b7\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.animation:animation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\eb7409b2f740eef5e5773d4717ff6572\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.animation:animation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\eb7409b2f740eef5e5773d4717ff6572\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.foundation:foundation-layout-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a096e448eae151ade06effe0616f98e7\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.foundation:foundation-layout-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a096e448eae151ade06effe0616f98e7\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.foundation:foundation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\02463a334dda2e27c1b76acb9c247924\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.foundation:foundation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\02463a334dda2e27c1b76acb9c247924\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.material3:material3-window-size-class-android:1.12.0-alpha03] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3e279af4042d503d3a4c4479dc902ca7\transformed\material3-window-size-class\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.material3:material3-window-size-class-android:1.12.0-alpha03] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3e279af4042d503d3a4c4479dc902ca7\transformed\material3-window-size-class\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-unit-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\cfc71e519b158900e9c068768843b92a\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-unit-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\cfc71e519b158900e9c068768843b92a\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-graphics-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\447b53ee5f01b6d2fc5345cddd18287a\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-graphics-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\447b53ee5f01b6d2fc5345cddd18287a\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-geometry-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\4019a0d92e5001bf8c5dcec9df14fb5d\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-geometry-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\4019a0d92e5001bf8c5dcec9df14fb5d\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-util-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\30007d513acf40133729be14039d69ea\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-util-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\30007d513acf40133729be14039d69ea\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-text-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\afd89e1c08fe0b735259a05e004329b8\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-text-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\afd89e1c08fe0b735259a05e004329b8\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1cc3269ac9aa693c92ebc7223654bf72\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1cc3269ac9aa693c92ebc7223654bf72\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\dfc2a155f4e674ae85aebdccb1b88d83\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\dfc2a155f4e674ae85aebdccb1b88d83\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\294658bd168c7c0eda2e39bb38c6736c\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\294658bd168c7c0eda2e39bb38c6736c\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a83c821a628c0ecda7cfc5baec180706\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a83c821a628c0ecda7cfc5baec180706\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d34b530277ac62ef8f99a4cb0b123996\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d34b530277ac62ef8f99a4cb0b123996\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\75307a3df2f2228770a9fed2ed01b3bc\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\75307a3df2f2228770a9fed2ed01b3bc\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\788df80a9224fe828e3994dde748bc4a\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\788df80a9224fe828e3994dde748bc4a\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-window-size-class-android:1.5.0-alpha22] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1985c9e36bf922e682bd6a011fa293f7\transformed\material3-window-size-class\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-window-size-class-android:1.5.0-alpha22] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1985c9e36bf922e682bd6a011fa293f7\transformed\material3-window-size-class\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b44f12bea9d1a976c8c21e98b6607281\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b44f12bea9d1a976c8c21e98b6607281\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ef1d67aadd1410df7045d4a2a83e4ed2\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ef1d67aadd1410df7045d4a2a83e4ed2\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bd5155b9832d8c181e2887a9b4539f2b\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bd5155b9832d8c181e2887a9b4539f2b\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\490c3aeca7db87636123dc129be8c4e1\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\490c3aeca7db87636123dc129be8c4e1\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\9f923ad1dfdcc008f77799c9a2e0c479\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\9f923ad1dfdcc008f77799c9a2e0c479\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b02a4620ca2688089718850fa809920d\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b02a4620ca2688089718850fa809920d\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\2f63f13afc069b5dc4b7935cc27d3d92\transformed\activity-ktx-1.12.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\2f63f13afc069b5dc4b7935cc27d3d92\transformed\activity-ktx-1.12.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\82bd36287d5f3c90c0bcb181fabe1c59\transformed\activity-1.12.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\82bd36287d5f3c90c0bcb181fabe1c59\transformed\activity-1.12.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7b4169be4843636e7ef817a16f07d7ee\transformed\activity-compose-1.12.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.12.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7b4169be4843636e7ef817a16f07d7ee\transformed\activity-compose-1.12.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\eddd95482c239159971b815c91022273\transformed\room-ktx-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\eddd95482c239159971b815c91022273\transformed\room-ktx-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7c77ab3c8c32f60b9c6dc4bb7e20f789\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7c77ab3c8c32f60b9c6dc4bb7e20f789\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3500d986c9069e0ed4a9f8b268fd1f24\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3500d986c9069e0ed4a9f8b268fd1f24\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\2e454a6568fa6bd44406786f62d12a17\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\2e454a6568fa6bd44406786f62d12a17\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\46536965a4911df0c99398c045618333\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\46536965a4911df0c99398c045618333\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\af85bd6a1846d93892819b711704c5d4\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\af85bd6a1846d93892819b711704c5d4\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3fe61da0fc5a1531bd1436e6e3499458\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3fe61da0fc5a1531bd1436e6e3499458\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\478f3af55988bf043f1c0c5a35417da5\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\478f3af55988bf043f1c0c5a35417da5\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6a9fb3bde1ef24ee90d82c3c61e5cddc\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6a9fb3bde1ef24ee90d82c3c61e5cddc\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\aff926336d7eb231495476b704703f04\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\aff926336d7eb231495476b704703f04\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bf1137a4b51e741285338bcee6c44c74\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bf1137a4b51e741285338bcee6c44c74\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5a0c70a2eeb7bbc3dbd4e809f6a8c71a\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5a0c70a2eeb7bbc3dbd4e809f6a8c71a\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\22ff340438206f652fada0c30f5f72ae\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\22ff340438206f652fada0c30f5f72ae\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\be3e642ae35f6acf32d6318a05cb650b\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\be3e642ae35f6acf32d6318a05cb650b\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\8752b452548fdf09405e43a0ee85a86f\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\8752b452548fdf09405e43a0ee85a86f\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\0a66fca2e7c8cd2ed7f54deee1c24715\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\0a66fca2e7c8cd2ed7f54deee1c24715\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3056a4e364d65a43e3af86907a39aebf\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3056a4e364d65a43e3af86907a39aebf\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.runtime:runtime-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\79b4de35dd2e27b9d19482eb1c13bbef\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.runtime:runtime-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\79b4de35dd2e27b9d19482eb1c13bbef\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.runtime:runtime-saveable-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a745f6e67dfc43e9aef7d6daff68f54f\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.runtime:runtime-saveable-android:1.12.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a745f6e67dfc43e9aef7d6daff68f54f\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\aa1ca1e077269181fcc3d945e1772ae8\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\aa1ca1e077269181fcc3d945e1772ae8\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7d6c41f37933439d8e9771c6a52dfcac\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7d6c41f37933439d8e9771c6a52dfcac\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\01289edf040d9823ff87db449dd1fd39\transformed\core-ktx-1.16.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\01289edf040d9823ff87db449dd1fd39\transformed\core-ktx-1.16.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d09d78d397adc99fdfb104d22e0d79e0\transformed\appcompat-resources-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d09d78d397adc99fdfb104d22e0d79e0\transformed\appcompat-resources-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed32c5073ec76ff28bbe0e2f9ef8df90\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed32c5073ec76ff28bbe0e2f9ef8df90\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\c3c543dc1b7d62d29054bd710e868376\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\c3c543dc1b7d62d29054bd710e868376\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\962b5dd1d0af943a201b76da01f614f5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\962b5dd1d0af943a201b76da01f614f5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\49a2a87b851cb01e3e453ad18bf954a0\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\49a2a87b851cb01e3e453ad18bf954a0\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3b52742f97f3a8b24ec06357a765f795\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3b52742f97f3a8b24ec06357a765f795\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bf565b67acd67e49f52ed6c9e8af579f\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\bf565b67acd67e49f52ed6c9e8af579f\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\fc5b7af1a6adcca6a24848d262a9a0fe\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\fc5b7af1a6adcca6a24848d262a9a0fe\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\9d1668e6f4e0261ed7ef83b801fb6a5f\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\9d1668e6f4e0261ed7ef83b801fb6a5f\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a0ab6e51421c44f6e6db77686ccea52e\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\a0ab6e51421c44f6e6db77686ccea52e\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ef404c2e6e8ac349b7873ee1a3c867b8\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ef404c2e6e8ac349b7873ee1a3c867b8\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.materialkolor:material-color-utilities-android:5.0.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\03259dcfad19815c1792034a5c43f397\transformed\material-color-utilities\AndroidManifest.xml:5:5-44
+MERGED from [com.materialkolor:material-color-utilities-android:5.0.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\03259dcfad19815c1792034a5c43f397\transformed\material-color-utilities\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7f1c31056f537a63ff70374d29aa2ff0\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\7f1c31056f537a63ff70374d29aa2ff0\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5cfbbc5e80d8eafade2ca7ce73c9072d\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\5cfbbc5e80d8eafade2ca7ce73c9072d\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\fcd259cd0551741a61ff02f08d05f7e6\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\fcd259cd0551741a61ff02f08d05f7e6\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\955eb6ca9c53bcc8a6f8553d865a856a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\955eb6ca9c53bcc8a6f8553d865a856a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\33ee18aff95f6d69146e59ff2fee9027\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\33ee18aff95f6d69146e59ff2fee9027\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ac4c59fc9fd4aff875269d163cc859ba\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ac4c59fc9fd4aff875269d163cc859ba\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ac7c3678989ff98da4f9468f9ed3ec5f\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ac7c3678989ff98da4f9468f9ed3ec5f\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\c7251d5081b1e4efb3a0fbcd24aad1a0\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\c7251d5081b1e4efb3a0fbcd24aad1a0\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\37c4240697ef23d84c9a9e6ea57d4fd8\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\37c4240697ef23d84c9a9e6ea57d4fd8\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\hayat\Downloads\HanageAlarm (1)\HanageAlarm\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\ed6cd6696e2e98c2a69ceb0e578a6f87\transformed\camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\d2c0db2f13b6b26d0dd115e9c0d1fddc\transformed\camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\hayat\.gradle\caches\9.7.1\transforms\3a5eb6286ee851b684fc37bd9f129cca\transformed\room-runtime\AndroidManifest.xml:25:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hayat\.gradle\caches\9.7.1\transforms\b643e1a5f64d3110bc4f156583045a41\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6ddbe09a0d5762d49a55fe32ff2aa0d2\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\hayat\.gradle\caches\9.7.1\transforms\1d892bbe49a128c5281863655b6ab26f\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\6f1004438659d923a1502b5969f42c38\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+permission#com.hanage.alarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+uses-permission#com.hanage.alarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\99232f85d10d724afefe8e6bfda95b52\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hayat\.gradle\caches\9.7.1\transforms\061262b401d06e0ae7e2e349cb335bea\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

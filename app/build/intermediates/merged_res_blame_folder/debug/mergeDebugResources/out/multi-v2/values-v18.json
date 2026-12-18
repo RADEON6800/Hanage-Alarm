@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.hanage.alarm.app-mergeDebugResources-45:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\hayat\\.gradle\\caches\\9.7.1\\transforms\\3b481c17532bfbcc5c05115686f70c99\\transformed\\appcompat-1.1.0\\res\\values-v18\\values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

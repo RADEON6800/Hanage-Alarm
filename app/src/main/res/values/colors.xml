@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- アラーム鳴動画面の背景色 -->
+    <color name="brand_red">#C63127</color>
+    <!-- 起動時のウィンドウ背景（miuix の標準 background に合わせる） -->
+    <color name="miuix_background_light">#FFF7F7F7</color>
+    <color name="miuix_background_dark">#FF000000</color>
+</resources>
